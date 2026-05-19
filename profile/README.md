@@ -16,8 +16,6 @@
 
 [![Discord][badges/disc]][disc]
 
-</div>
-
 ---
 
 ## Projects
@@ -28,8 +26,8 @@
 
 ---
 
-<div align="center">
-  <a href="https://discord.gg/2cB4vBAEWk">Discord</a> ·
-  <a href="https://cascadeui.github.io/Cascade/">Documentation</a> ·
-  <a href="https://github.com/cascadeui/cascade/releases/latest">Latest Release</a>
+<a href="https://discord.gg/2cB4vBAEWk">Discord</a> ·
+<a href="https://cascadeui.github.io/Cascade/">Documentation</a> ·
+<a href="https://github.com/cascadeui/cascade/releases/latest">Latest Release</a>
+
 </div>
