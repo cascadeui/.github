@@ -7,9 +7,9 @@
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cascade_span_dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/cascade_span_light.png">
-    <img alt="Cascade" src="assets/cascade_span_light.png" width="280">
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/cascade_span_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="../assets/cascade_span_light.png">
+    <img alt="Cascade" src="../assets/cascade_span_light.png" width="280">
   </picture>
 
   <p>Home of the Cascade Luau UI Library, and all related projects!</p>
